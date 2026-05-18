@@ -1,3 +1,5 @@
+> **Note:** Some core source code files and premium modules are intentionally hidden from this public repository for security and licensing purposes. Full source access, additional modules, and complete project files can be provided upon request.
+> 
 # Multitenant Ecommerce Website
 
 A powerful multi-tenant ecommerce SaaS platform built with Laravel, designed for entrepreneurs, agencies, and businesses to create and manage multiple online stores from a single system.
